@@ -15,6 +15,9 @@ body {
   background: dodgerblue;
   margin: 10px;
   padding: 8px;
+  box-sizing: border-box;
+  display: inline-block;
+  width: 384px;
 }
 
 button {
@@ -26,7 +29,6 @@ button {
 
 .card h1{
   font-size: 16px;
-  /* margin-top: 5px; */
 }
 
 .card .button-container{
