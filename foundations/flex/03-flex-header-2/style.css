@@ -52,11 +52,12 @@ ul {
   display: flex;
   padding: 0px;
   gap: 10px;
+  flex: auto;
 }
 
-.left{
+/* .right{
   display: flex;
   gap: 16px;
   justify-content: end;
   align-items: center;
-}
+} */
